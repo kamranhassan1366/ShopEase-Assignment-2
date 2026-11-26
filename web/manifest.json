@@ -1,0 +1,11 @@
+{
+  "name": "ShopEase",
+  "short_name": "ShopEase",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#172A5A",
+  "theme_color": "#172A5A",
+  "description": "ShopEase shopping application",
+  "orientation": "portrait",
+  "prefer_related_applications": false
+}
